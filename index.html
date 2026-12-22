@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#214d3e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="VitaGuide">
+<title>VitaGuide | Bilinçli sağlık, sade bilgi</title>
+<style>
+:root{--green:#214d3e;--green2:#326b55;--sage:#e7efe5;--cream:#f7f6ef;--paper:#fffefa;--ink:#243b32;--muted:#718078;--line:#e4e8df;--blue:#eaf0f2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}button,input{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.top{background:var(--green);color:white}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;color:white;text-decoration:none;font-size:22px;font-weight:760;letter-spacing:-.8px}.mark{width:39px;height:39px;border-radius:13px;background:#dce9dc;color:var(--green);display:grid;place-items:center;font-size:23px}.links{display:flex;gap:24px}.links a{color:#e6eee8;text-decoration:none;font-size:13px}.links a:hover{color:white}.menu{display:none;background:transparent;border:1px solid #ffffff55;color:white;border-radius:10px;padding:7px 11px}.hero{background:var(--green);color:white;padding:65px 0 82px;position:relative;overflow:hidden}.hero:after{content:"✳";position:absolute;right:7%;top:8px;font-size:260px;color:#ffffff0c;line-height:1}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:750;color:#b9d0c0}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.07;letter-spacing:-2.8px;max-width:690px;margin:17px 0}.hero p{max-width:560px;color:#d5e1d8;font-size:16px}.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:26px}.btn{border:0;border-radius:12px;padding:12px 18px;background:#dce9dc;color:var(--green);font-weight:700}.btn.alt{background:#ffffff16;color:white;border:1px solid #ffffff50}.hero-note{font-size:12px;color:#c6d7cb;margin-top:30px}.section{padding:62px 0}.section.soft{background:#edf1e8}.head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.head h2{font-size:clamp(25px,3vw,34px);letter-spacing:-1px;margin:5px 0}.head p{margin:0;color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:21px;box-shadow:0 5px 18px #294a3510}.icon{height:46px;width:46px;border-radius:15px;background:var(--sage);display:grid;place-items:center;font-size:23px;margin-bottom:14px}.card h3{margin:0 0 7px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px}.card .more{display:inline-block;margin-top:15px;color:var(--green2);font-size:13px;font-weight:750;text-decoration:none}.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{border-radius:20px;padding:26px;background:#e4eee5}.panel.blue{background:var(--blue)}.panel h3{font-size:20px;margin:12px 0 8px}.panel p{color:#61736a;font-size:14px;margin:0}.searchbar{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:13px;background:white;outline:none}.searchbar:focus{border-color:#79a38b;box-shadow:0 0 0 3px #79a38b22}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 20px}.chip{border:1px solid var(--line);border-radius:30px;padding:8px 14px;background:white;color:#617168;font-size:12px}.chip.active{background:var(--green);border-color:var(--green);color:white}.content{display:none}.content.active{display:block}.detail{background:white;border:1px solid var(--line);border-radius:20px;padding:26px;margin-top:20px}.detail h3{margin:20px 0 5px}.detail p,.detail li{color:#65746c;font-size:14px}.warning{background:#fff5e5;border:1px solid #efdfc2;border-radius:13px;padding:14px;color:#735f3f;font-size:13px;margin-top:18px}.guide-row{display:flex;gap:16px;align-items:flex-start;background:white;border:1px solid var(--line);border-radius:16px;padding:19px;margin:12px 0}.guide-row .icon{flex:none;margin:0}.guide-row h3{margin:0 0 5px;font-size:16px}.guide-row p{margin:0;color:var(--muted);font-size:13px}.footer{background:#183c30;color:#d9e5dc;padding:36px 0}.footer small{color:#a9c0b1}.footer .wrap{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.empty{padding:25px;text-align:center;color:var(--muted);background:white;border:1px dashed var(--line);border-radius:15px}.save{float:right;border:1px solid var(--line);background:white;border-radius:10px;padding:8px 11px;color:var(--green)}.tag{font-size:11px;text-transform:uppercase;letter-spacing:1.3px;color:var(--green2);font-weight:750}
+@media(max-width:760px){.links{display:none;position:absolute;z-index:5;top:68px;left:20px;right:20px;background:#214d3e;padding:18px;border-radius:14px;flex-direction:column;gap:14px}.links.open{display:flex}.menu{display:block}.hero{padding:49px 0 58px}.hero:after{right:-50px;top:65px;font-size:190px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.card{padding:15px}.split{grid-template-columns:1fr}.section{padding:45px 0}.head{align-items:start;flex-direction:column}.nav{height:68px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.wrap{width:min(100% - 30px,1120px)}.hero h1{letter-spacing:-1.8px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="#home"><span class="mark">✳</span> VitaGuide</a>
+<nav class="links" id="navlinks"><a href="#home">Ana Sayfa</a><a href="#rehber">Başlangıç Rehberi</a><a href="#takviyeler">Takviyeler</a><a href="#kilavuzlar">Kılavuzlar</a><a href="#bilim">Bilimsel Yaklaşım</a></nav>
+<button class="menu" id="menu" aria-label="Menüyü aç">Menü ☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="eyebrow">Sağlık bilgisi · Sade ve anlaşılır</div>
+<h1>Ne kullandığını bil.<br>Daha bilinçli seç.</h1>
+<p>Vitaminler ve takviyeler hakkında karmaşık olmayan, anlaşılır bilgiler. VitaGuide ürün satmaz; öğrenmen, sorularını doğru sorman ve bilinçli karar vermen için yanında olur.</p>
+<div class="actions"><a class="btn" href="#takviyeler">Takviyeleri keşfet →</a><a class="btn alt" href="#rehber">Başlangıç rehberi</a></div>
+<div class="hero-note">Bilgi edin · Etiketleri oku · Gerektiğinde sağlık uzmanına danış</div>
+</div></section>
+<section class="section" id="rehber"><div class="wrap">
+<div class="head"><div><div class="tag">01 · Başlangıç rehberi</div><h2>Önce temel bilgileri öğren</h2><p>Takviyeleri tanımak için küçük ama faydalı adımlar.</p></div></div>
+<div class="grid">
+<article class="card"><div class="icon">🧭</div><h3>Takviye nedir?</h3><p>Takviye edici gıdaların ne olduğunu ve normal beslenmeden nasıl ayrıldığını öğren.</p><a class="more" href="#bilim">Temel yaklaşım →</a></article>
+<article class="card"><div class="icon">🏷️</div><h3>Etiket nasıl okunur?</h3><p>İçerik miktarı, porsiyon, uyarılar ve günlük alım bilgilerine dikkat et.</p><a class="more" href="#kilavuzlar">Etiket kılavuzu →</a></article>
+<article class="card"><div class="icon">💬</div><h3>Doğru soruları sor</h3><p>Bir takviyeyi kullanmadan önce ihtiyaç, ilaç etkileşimi ve güvenlik konularını değerlendir.</p><a class="more" href="#bilim">Güvenli yaklaşım →</a></article>
+</div></div></section>
+<section class="section soft" id="takviyeler"><div class="wrap">
+<div class="head"><div><div class="tag">02 · Bilgi kütüphanesi</div><h2>Takviyeleri tanı</h2><p>İsme göre ara veya kategori seçerek göz at.</p></div></div>
+<input id="search" class="searchbar" type="search" placeholder="⌕  Örn. magnezyum, omega-3, kolajen..." aria-label="Takviye ara">
+<div class="filters" id="filters"><button class="chip active" data-filter="Tümü">Tümü</button><button class="chip" data-filter="Vitamin">Vitaminler</button><button class="chip" data-filter="Mineral">Mineraller</button><button class="chip" data-filter="Diğer">Diğer takviyeler</button></div>
+<div class="grid" id="supplements"></div><div id="detail"></div>
+</div></section>
+<section class="section" id="kilavuzlar"><div class="wrap">
+<div class="head"><div><div class="tag">03 · Yaşam kılavuzları</div><h2>Günlük yaşamda bilinçli adımlar</h2><p>Takviyelerin yanında temel yaşam alışkanlıkları da önemlidir.</p></div></div>
+<div class="split">
+<div class="panel"><div class="icon">🌙</div><h3>Uyku rutini</h3><p>Düzenli uyku saatleri, sakin bir uyku ortamı ve yatmadan önce ekran kullanımını azaltmak uyku düzenini destekleyebilir. Uyku sorunun sürüyorsa sağlık uzmanına danış.</p></div>
+<div class="panel blue"><div class="icon">🥗</div><h3>Beslenme ve iyi oluş</h3><p>Çeşitli ve dengeli beslenme, yeterli sıvı alımı ve düzenli hareket sağlıklı yaşamın temel parçalarıdır. Takviyeler bunların yerine geçmez.</p></div>
+</div>
+<div class="guide-row"><div class="icon">🏷️</div><div><h3>Takviye etiketi kontrol listesi</h3><p>İçindekiler, porsiyon miktarı, uyarılar, son kullanma tarihi ve üretici bilgilerini kontrol et. Birden fazla ürünün aynı bileşeni içerip içermediğine dikkat et.</p></div></div>
+<div class="guide-row"><div class="icon">🧑‍⚕️</div><div><h3>Uzmanına danışmayı unutma</h3><p>İlaç kullanıyorsan, kronik bir rahatsızlığın varsa, hamileysen veya emziriyorsan takviye kullanmadan önce doktor ya da eczacı görüşü al.</p></div></div>
+</div></section>
+<section class="section soft" id="bilim"><div class="wrap">
+<div class="head"><div><div class="tag">04 · Bilimsel yaklaşım</div><h2>Güvenilir bilgi, açık sınırlar</h2><p>VitaGuide'ın amacı satış yapmak değil, bilgiyi anlaşılır kılmak.</p></div></div>
+<div class="split">
+<div class="card"><div class="icon">📚</div><h3>Kaynaklara önem veririz</h3><p>Bilgileri hazırlarken NIH, NCCIH ve NHS gibi sağlık kurumlarının yayınları başvurulabilecek kaynaklar arasındadır. Her içerik için kaynak ve güncelleme tarihi ayrıca belirtilmelidir.</p></div>
+<div class="card"><div class="icon">🛡️</div><h3>Tanı veya reçete sunmayız</h3><p>Bir takviyenin herkese uygun olduğunu söylemeyiz. Kişisel ihtiyaç, eksiklik ve güvenli kullanım değerlendirmesi sağlık uzmanının alanıdır.</p></div>
+</div>
+<div class="warning"><strong>Önemli sağlık notu:</strong> Bu site genel bilgilendirme amacı taşır; tıbbi tanı, tedavi veya kişiye özel takviye önerisi sunmaz. Takviyeler ilaçlarla etkileşebilir ve gereğinden fazla alındığında zarar verebilir. Kullanım kararı öncesinde sağlık uzmanına danışın.</div>
+</div></section>
+<section class="section" id="favoriler"><div class="wrap"><div class="head"><div><div class="tag">05 · Kişisel alan</div><h2>Kaydettiklerin</h2><p>Sonra tekrar okumak istediğin bilgi kartları.</p></div></div><div class="grid" id="saved"><div class="empty">Henüz favori eklemedin. Kütüphaneden bir içerik kaydedebilirsin.</div></div></div></section>
+</main>
+<footer class="footer"><div class="wrap"><div><strong style="font-size:20px">✳ VitaGuide</strong><p style="max-width:450px;font-size:13px">Vitaminler ve takviyeler hakkında sade bilgi. Bilinçli seçimler, güvenilir kaynaklar.</p></div><div><strong>Bilgilendirme</strong><p style="font-size:12px">Tıbbi tavsiye yerine geçmez.<br>Satış veya ürün tanıtımı yapılmaz.</p><small>© 2026 VitaGuide · Eğitim amaçlı proje</small></div></div></footer>
+<script>
+const data=[
+{id:'mg',name:'Magnezyum',cat:'Mineral',emoji:'🌿',desc:'Kas ve sinir sistemi işlevleri ile enerji metabolizmasında rol alan mineral.',role:'Magnezyum; normal kas ve sinir sistemi işlevine, enerji oluşum metabolizmasına ve elektrolit dengesine katkıda bulunur.',sources:'Kuruyemişler, baklagiller, tam tahıllar ve yeşil yapraklı sebzeler.',caution:'Bazı ilaçlarla etkileşebilir. Böbrek işlevi bozuk olan kişilerde takviye kullanımı özel değerlendirme gerektirir.'},
+{id:'omega',name:'Omega-3',cat:'Diğer',emoji:'🐟',desc:'EPA ve DHA gibi yağ asitlerini içeren çoklu doymamış yağ grubu.',role:'EPA ve DHA, yeterli miktarda alındığında kalbin normal işlevine katkıda bulunur. Etki, alınan miktara bağlıdır.',sources:'Somon, sardalya, uskumru gibi yağlı balıklar; bazı bitkisel besinlerde ALA bulunur.',caution:'Kan sulandırıcı ilaç kullananlar veya ameliyat planı olanlar sağlık uzmanına danışmalıdır.'},
+{id:'collagen',name:'Kolajen',cat:'Diğer',emoji:'🫧',desc:'Vücutta bağ dokusunun yapısında bulunan bir proteindir.',role:'Kolajen; deri, kemik, kıkırdak ve tendon gibi dokuların yapısında yer alır. Takviye ürünlerine ilişkin kanıtlar kullanım amacına göre değişir.',sources:'Vücut kolajeni amino asitlerden üretir; yeterli protein içeren dengeli beslenme bu süreçte rol oynar.',caution:'Ürünlerin içeriği ve kalitesi değişebilir. Belirli bir sağlık etkisi garanti edilemez.'},
+{id:'d',name:'D Vitamini',cat:'Vitamin',emoji:'☀️',desc:'Kalsiyum emilimi ve kemik sağlığıyla ilişkili vitamin.',role:'D vitamini, kalsiyum ve fosforun vücutta kullanılmasına yardımcı olur ve kemiklerin korunmasına katkı sağlar.',sources:'Güneş ışığıyla deride üretim; yağlı balık, yumurta sarısı ve zenginleştirilmiş besinler.',caution:'Aşırı alımı zararlı olabilir. İhtiyaç ve doz değerlendirmesi sağlık uzmanıyla yapılmalıdır.'},
+{id:'c',name:'C Vitamini',cat:'Vitamin',emoji:'🍊',desc:'Antioksidan işlevleri ve normal bağışıklık sistemi fonksiyonuyla bilinir.',role:'Kollajen oluşumuna, demir emilimine ve hücrelerin oksidatif stresten korunmasına katkıda bulunur.',sources:'Turunçgiller, kivi, biber, çilek ve brokoli.',caution:'Yüksek miktarlar bazı kişilerde sindirim rahatsızlıklarına yol açabilir.'},
+{id:'b12',name:'B12 Vitamini',cat:'Vitamin',emoji:'🧠',desc:'Sinir sistemi ve kırmızı kan hücresi oluşumunda görev alır.',role:'Normal sinir sistemi işlevine ve normal enerji oluşum metabolizmasına katkıda bulunur.',sources:'Et, balık, süt ürünleri, yumurta ve zenginleştirilmiş gıdalar.',caution:'Eksiklik şüphesinde sağlık uzmanı değerlendirmesi ve gerekli testler önemlidir.'},
+{id:'zinc',name:'Çinko',cat:'Mineral',emoji:'💧',desc:'Bağışıklık sistemi, hücre bölünmesi ve normal cilt sağlığıyla ilişkilidir.',role:'Normal bağışıklık fonksiyonuna ve hücrelerin oksidatif stresten korunmasına katkıda bulunur.',sources:'Et, deniz ürünleri, baklagiller, tohumlar ve kuruyemişler.',caution:'Uzun süre yüksek doz kullanımı bakır eksikliğine neden olabilir.'},
+{id:'iron',name:'Demir',cat:'Mineral',emoji:'🩸',desc:'Hemoglobin oluşumu ve oksijen taşınmasında görev alan temel mineral.',role:'Normal kırmızı kan hücresi ve hemoglobin oluşumuna katkıda bulunur.',sources:'Et, baklagiller, koyu yeşil yapraklı sebzeler.',caution:'Demir takviyesi ihtiyaç değerlendirmesi olmadan kullanılmamalıdır; fazlası zararlı olabilir.'}
+];
+const el=id=>document.getElementById(id);let filter='Tümü';let favorites=JSON.parse(localStorage.getItem('vg-favorites')||'[]');
+function card(x){return `<article class="card"><div class="icon">${x.emoji}</div><button class="save" data-save="${x.id}" aria-label="Favoriye ekle">${favorites.includes(x.id)?'♥':'♡'}</button><h3>${x.name}</h3><p>${x.desc}</p><a class="more" href="#takviyeler" data-detail="${x.id}">Bilgileri incele →</a></article>`}
+function render(){let q=el('search').value.toLocaleLowerCase('tr');let arr=data.filter(x=>(filter==='Tümü'||x.cat===filter)&&(x.name.toLocaleLowerCase('tr').includes(q)||x.desc.toLocaleLowerCase('tr').includes(q)));el('supplements').innerHTML=arr.length?arr.map(card).join(''):'<div class="empty">Aradığın başlık bulunamadı.</div>';renderSaved()}
+function renderSaved(){let arr=data.filter(x=>favorites.includes(x.id));el('saved').innerHTML=arr.length?arr.map(card).join(''):'<div class="empty">Henüz favori eklemedin. Kütüphaneden bir içerik kaydedebilirsin.</div>'}
+function showDetail(id){let x=data.find(y=>y.id===id);if(!x)return;el('detail').innerHTML=`<article class="detail"><button class="save" data-save="${x.id}">${favorites.includes(x.id)?'♥ Kaydedildi':'♡ Kaydet'}</button><div class="tag">${x.cat} · Bilgi kartı</div><h2>${x.emoji} ${x.name}</h2><p>${x.desc}</p><h3>Vücuttaki rolü</h3><p>${x.role}</p><h3>Besin kaynakları</h3><p>${x.sources}</p><h3>Dikkat edilmesi gerekenler</h3><p>${x.caution}</p><div class="warning">Bu bilgiler genel bilgilendirme amaçlıdır. Kişisel takviye ihtiyacını veya dozunu belirlemez. İlaç kullanımı, gebelik, emzirme veya kronik hastalık durumunda sağlık uzmanına danışın.</div></article>`}
+el('search').addEventListener('input',render);el('filters').addEventListener('click',e=>{let b=e.target.closest('[data-filter]');if(!b)return;filter=b.dataset.filter;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x===b));render()});
+document.addEventListener('click',e=>{let d=e.target.closest('[data-detail]');if(d){e.preventDefault();showDetail(d.dataset.detail);el('detail').scrollIntoView({behavior:'smooth',block:'start'})}let s=e.target.closest('[data-save]');if(s){let id=s.dataset.save;favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];localStorage.setItem('vg-favorites',JSON.stringify(favorites));render();if(el('detail').innerHTML)showDetail(id)}});
+el('menu').addEventListener('click',()=>el('navlinks').classList.toggle('open'));document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>el('navlinks').classList.remove('open')));render();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js').catch(err => {
+      console.warn('Service worker kaydedilemedi:', err);
+    });
+  });
+}
+</script>
+</body></html>

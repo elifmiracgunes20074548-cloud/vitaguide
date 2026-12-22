@@ -1,0 +1,16 @@
+VitaGuide PWA paketi
+
+İÇERİK
+- index.html: Web sitesinin mobil uyumlu ana dosyası
+- manifest.webmanifest: Uygulama adı, simgesi ve açılış ayarları
+- service-worker.js: Önbellek ve temel çevrimdışı destek
+- icon.svg, icon-192.png, icon-512.png: Uygulama simgeleri (Android kurulum uyumlu)
+
+TELEFONA KURULUM
+1. Bu klasördeki dosyaların tamamını aynı klasör yapısıyla HTTPS destekli bir statik web barındırma hizmetine yükleyin.
+2. Yayınlanan HTTPS adresini Android telefonunuzda Chrome ile açın.
+3. Chrome menüsünden "Ana ekrana ekle" veya "Uygulamayı yükle" seçeneğine dokunun.
+4. VitaGuide simgesi ana ekranda görünür.
+
+NOT
+PWA kurulumu için site HTTPS üzerinden yayınlanmalıdır (localhost geliştirme istisnası). Bu ZIP dosyası PWA olarak yayınlamaya hazır pakettir; tek başına APK değildir. HTTPS üzerinde yayınlandıktan sonra Android Chrome üzerinden ana ekrana/uygulama olarak kurulabilir. Google Play için ayrıca Android paketleme ve mağaza süreci gerekir.
